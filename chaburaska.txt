@@ -1229,7 +1229,6 @@ github.com
 kerish.org
 kerish.net
 kerishdoctor.com
-akamaized.net
 ibyteimg.com
 byteoversea.net
 ttoversea.net

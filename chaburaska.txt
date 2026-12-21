@@ -1235,7 +1235,6 @@ ttoversea.net
 ttoverseaus.net
 tlivecdn.com
 ttlivecdn.com
-edgecastcdn.net
 p16-tiktokcdn-com.akamaized.net
 ncsoft.com
 plaync.com

@@ -1246,7 +1246,6 @@ plaync.co.kr
 amazonaws.com
 api.met.no
 githubusercontent.com
-cloudflare.com
 myteamspeak.com
 teamspeak.com
 push.myteamspeak.com
